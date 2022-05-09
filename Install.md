@@ -40,7 +40,7 @@ For a detailed tutorial how to install Apache and PHP check out this video: [You
 
 
 4. Click on Apache config and select httpd.conf
-5. Search for DocumentRoot and <Directory> around line 252.
+5. Search for DocumentRoot and Directory around line 252.
 6. add /public behind /htdocs in both lines
 7. Enable Rewrite and Headers module by removing the # infront
 
