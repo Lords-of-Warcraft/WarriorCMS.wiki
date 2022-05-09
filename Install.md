@@ -53,7 +53,7 @@ For a detailed tutorial how to install Apache and PHP check out this video: [You
 # How to install the CMS
 
 1. Download the latest release [here](https://github.com/World-of-Warriors/WarriorCMS/releases/latest)
-2. Unzip all files into your webserver
+2. Unzip all files into your webservers htdocs folder
 3. Rename the .env.example file to .env
 4. Launch your application
 5. Navigate through the installer
