@@ -1,1 +1,1 @@
-&copy; World of Warriors
+&copy; [World of Warriors ](https://world-of-warriors.de)
